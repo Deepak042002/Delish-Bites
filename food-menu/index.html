@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="container">
+      <div class="brand">
+        <div class="brand-row">
+          <img class="logo" src="logo.png" alt="Delish Bites logo">
+          <h1>Delish Bites</h1>
+        </div>
+        <p class="tagline">Authentic Indian Flavours, Made with Love</p>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <div class="nav-links" role="list">
+          <a href="#home" role="listitem" class="nav-link">Home</a>
+          <a href="#services" role="listitem" class="nav-link">Services</a>
+          <a href="#contact" role="listitem" class="nav-link">Contact Us</a>
+        </div>
+        <div class="search-group">
+          <input id="searchInput" class="search-input" type="search" placeholder="Search dishes..." aria-label="Search menu">
+          <button id="voiceBtn" class="icon-btn" type="button" aria-label="Voice search" title="Voice search">
+            <span class="icon-mic" aria-hidden="true">🎤</span>
+          </button>
+        </div>
+        <button id="loginBtn" class="btn" type="button">Login</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="services" id="services">
+      <h2>Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>Dine-In</h3>
+          <p>Enjoy a cozy ambience with quick service and fresh meals.</p>
+        </div>
+        <div class="service-card">
+          <h3>Takeaway</h3>
+          <p>Order ahead and pick up your favourites on the go.</p>
+        </div>
+        <div class="service-card">
+          <h3>Delivery</h3>
+          <p>Hot and fresh food delivered right to your doorstep.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <h2>Our Menu</h2>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Items will be injected by script.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Delish Bites</h3>
+          <p>Savour the best of Indian cuisine with a modern twist.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>Email: hello@delishbites.example</p>
+          <p>Phone: +91 98765 43210</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p>Mon-Sun: 11:00 AM - 11:00 PM</p>
+        </div>
+      </div>
+      <p class="thank-you">Thank you for visiting our website. We truly appreciate your time and hope our menu delighted your taste buds. Come back soon!</p>
+      <p class="copyright">© <span id="year"></span> Delish Bites. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
